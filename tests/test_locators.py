@@ -49,3 +49,6 @@ def test_dynamic_loading_presence_only(driver):
     )
     assert message.is_displayed()
     assert message.text == "Hello World!"
+
+def test_intentional_failure():
+    assert 1 == 2, "Намеренное падение"
